@@ -1,0 +1,592 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <link rel="icon" type="image/jpeg" href="Images/Logo.jpeg">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0b1020" />
+  <title>Time Quest</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="bg-gradient"></div>
+  <div class="particles" aria-hidden="true"></div>
+
+  <div class="loading-screen" id="loadingScreen">
+    <div class="loading-card glass">
+        <div class="logo pulse">
+            <img src="Images/Logo.jpeg" alt="Time Quest Logo">
+        </div>
+      <h1>Time Quest</h1>
+      <p>Loading premium interface...</p>
+      <div class="loading-bar">
+        <span></span>
+      </div>
+    </div>
+  </div>
+
+  <header class="topbar glass">
+    <div class="brand">
+        <div class="brand-mark">
+            <img src="Images/Logo.jpeg" alt="Time Quest Logo">
+        </div>
+      <div>
+        <strong>Time Quest</strong>
+        <small>Premium UI Preview</small>
+      </div>
+    </div>
+
+    <div class="topbar-actions">
+      <button class="icon-btn" id="themeBtn" aria-label="Toggle theme">☾</button>
+      <button class="icon-btn" id="soundBtn" aria-label="Toggle sound">🔊</button>
+      <button class="icon-btn" id="musicBtn" aria-label="Toggle music">♫</button>
+    </div>
+  </header>
+
+  <main class="app-shell">
+    <section class="hero glass">
+      <div class="hero-copy">
+        <span class="eyebrow">Neon Timing Game</span>
+        <h1>Time Quest</h1>
+        <p>
+          A sleek modern interface built for a fast, premium browser game experience.
+          This version focuses on the full UI only.
+        </p>
+
+        <div class="hero-actions">
+          <button class="primary-btn" data-view="play">Start Game</button>
+          <button class="secondary-btn" data-view="stats">Statistics</button>
+        </div>
+
+        <div class="hero-meta">
+          <div class="mini-chip">v1.0.0</div>
+          <div class="mini-chip">Dev Placeholder</div>
+          <div class="mini-chip">Responsive UI</div>
+        </div>
+      </div>
+
+      <div class="hero-panel">
+        <div class="timer-card glass">
+          <span class="timer-label">Target Time</span>
+          <div class="timer-value">8.35</div>
+          <span class="timer-unit">seconds</span>
+        </div>
+
+        <div class="status-grid">
+          <div class="status-tile glass">
+            <span>Score</span>
+            <strong>12,480</strong>
+          </div>
+          <div class="status-tile glass">
+            <span>Level</span>
+            <strong>18</strong>
+          </div>
+          <div class="status-tile glass">
+            <span>Coins</span>
+            <strong>2,150</strong>
+          </div>
+          <div class="status-tile glass">
+            <span>Streak</span>
+            <strong>07</strong>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="menu-grid">
+      <button class="menu-card glass active" data-view="play">
+        <span class="menu-icon">▶</span>
+        <strong>Start Game</strong>
+        <small>Jump into the timing challenge</small>
+      </button>
+
+      <button class="menu-card glass" data-view="highscore">
+        <span class="menu-icon">★</span>
+        <strong>High Score</strong>
+        <small>Best results and records</small>
+      </button>
+
+      <button class="menu-card glass" data-view="stats">
+        <span class="menu-icon">▣</span>
+        <strong>Statistics</strong>
+        <small>Track wins, accuracy, and playtime</small>
+      </button>
+
+      <button class="menu-card glass" data-view="leaderboard">
+        <span class="menu-icon">⇅</span>
+        <strong>Leaderboard</strong>
+        <small>Competitive rankings preview</small>
+      </button>
+
+      <button class="menu-card glass" data-view="daily">
+        <span class="menu-icon">✦</span>
+        <strong>Daily Challenge</strong>
+        <small>One challenge per day</small>
+      </button>
+
+      <button class="menu-card glass" data-view="settings">
+        <span class="menu-icon">⚙</span>
+        <strong>Settings</strong>
+        <small>Theme, sound, and animation</small>
+      </button>
+
+      <button class="menu-card glass" data-view="about">
+        <span class="menu-icon">i</span>
+        <strong>About</strong>
+        <small>Project details and future-ready stack</small>
+      </button>
+    </section>
+
+    <section class="content-grid">
+      <article class="content-panel glass view active" id="play">
+        <div class="panel-header">
+          <h2>Game Preview</h2>
+          <span class="badge glow">UI Only</span>
+        </div>
+
+        <div class="play-card">
+          <div class="play-stage">
+            <div class="countdown">GO!</div>
+            <div class="big-clock">00.000</div>
+            <div class="helper-text">Press Start to launch the full game logic later</div>
+          </div>
+
+          <div class="play-controls">
+            <button class="primary-btn">Start</button>
+            <button class="danger-btn">Stop</button>
+            <button class="ghost-btn">Reset</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="content-panel glass view" id="stats">
+        <div class="panel-header">
+          <h2>Statistics</h2>
+          <span class="badge">Local Storage Ready</span>
+        </div>
+
+        <div class="stats-grid">
+          <div class="stat-box">
+            <span>Total Games</span>
+            <strong>128</strong>
+          </div>
+          <div class="stat-box">
+            <span>Wins</span>
+            <strong>96</strong>
+          </div>
+          <div class="stat-box">
+            <span>Losses</span>
+            <strong>32</strong>
+          </div>
+          <div class="stat-box">
+            <span>Best Score</span>
+            <strong>9,820</strong>
+          </div>
+          <div class="stat-box">
+            <span>Average Accuracy</span>
+            <strong>94.8%</strong>
+          </div>
+          <div class="stat-box">
+            <span>Highest Streak</span>
+            <strong>14</strong>
+          </div>
+        </div>
+
+        <div class="progress-wrap">
+          <label>XP Progress</label>
+          <div class="progress-bar"><span style="width: 68%"></span></div>
+        </div>
+
+        <div class="progress-wrap">
+          <label>Level Progress</label>
+          <div class="progress-bar"><span style="width: 42%"></span></div>
+        </div>
+      </article>
+
+      <article class="content-panel glass view" id="leaderboard">
+        <div class="panel-header">
+          <h2>Leaderboard</h2>
+          <span class="badge">Future API Ready</span>
+        </div>
+
+        <div class="leaderboard-list">
+          <div class="leader-row">
+            <span>01</span>
+            <strong>NeoFlash</strong>
+            <em>12,450</em>
+          </div>
+          <div class="leader-row">
+            <span>02</span>
+            <strong>BluePulse</strong>
+            <em>11,980</em>
+          </div>
+          <div class="leader-row">
+            <span>03</span>
+            <strong>TimeLord</strong>
+            <em>11,540</em>
+          </div>
+          <div class="leader-row">
+            <span>04</span>
+            <strong>GlitchPro</strong>
+            <em>10,890</em>
+          </div>
+          <div class="leader-row">
+            <span>05</span>
+            <strong>StreakX</strong>
+            <em>10,250</em>
+          </div>
+        </div>
+      </article>
+
+      <article class="content-panel glass view" id="daily">
+        <div class="panel-header">
+          <h2>Daily Challenge</h2>
+          <span class="badge hot">One Reward / Day</span>
+        </div>
+
+        <div class="challenge-card">
+          <div>
+            <span class="label">Today’s Challenge</span>
+            <h3>Hit 8.35s with less than 0.05 difference</h3>
+            <p>Reward: +250 XP, +80 Coins, Special Badge</p>
+          </div>
+          <button class="primary-btn">Claim Reward</button>
+        </div>
+      </article>
+
+      <article class="content-panel glass view" id="settings">
+        <div class="panel-header">
+          <h2>Settings</h2>
+          <span class="badge">Customize</span>
+        </div>
+
+        <div class="settings-list">
+          <div class="setting-item">
+            <div>
+              <strong>Dark Mode</strong>
+              <small>Premium neon dark UI</small>
+            </div>
+            <label class="switch">
+              <input type="checkbox" id="darkToggle" checked>
+              <span></span>
+            </label>
+          </div>
+
+          <div class="setting-item">
+            <div>
+              <strong>Sound</strong>
+              <small>Button and gameplay effects</small>
+            </div>
+            <label class="switch">
+              <input type="checkbox" id="soundToggle" checked>
+              <span></span>
+            </label>
+          </div>
+
+          <div class="setting-item">
+            <div>
+              <strong>Music</strong>
+              <small>Ambient background music</small>
+            </div>
+            <label class="switch">
+              <input type="checkbox" id="musicToggle" checked>
+              <span></span>
+            </label>
+          </div>
+
+          <div class="setting-item">
+            <div>
+              <strong>Animations</strong>
+              <small>Particles and micro interactions</small>
+            </div>
+            <label class="switch">
+              <input type="checkbox" id="animToggle" checked>
+              <span></span>
+            </label>
+          </div>
+        </div>
+
+        <button class="ghost-btn full-width">Reset Statistics</button>
+      </article>
+
+      <article class="content-panel glass view" id="highscore">
+        <div class="panel-header">
+          <h2>High Score</h2>
+          <span class="badge glow">Saved Permanently</span>
+        </div>
+
+        <div class="highscore-card">
+          <div class="score-ring">
+            <span>12,480</span>
+            <small>Best Score</small>
+          </div>
+
+          <div class="highscore-details">
+            <div><span>Best Accuracy</span><strong>99.92%</strong></div>
+            <div><span>Best Time</span><strong>8.35s</strong></div>
+            <div><span>Best Difference</span><strong>0.02s</strong></div>
+            <div><span>Date</span><strong>24 Jul 2026</strong></div>
+          </div>
+        </div>
+      </article>
+
+      <article class="content-panel glass view" id="about">
+        <div class="panel-header">
+          <h2>About</h2>
+          <span class="badge">Ready for Expansion</span>
+        </div>
+
+        <p class="about-text">
+          This interface is structured to make future gameplay, authentication,
+          cloud save, ads, multiplayer, seasons, and missions easy to add later.
+        </p>
+
+        <div class="about-tags">
+          <span>Firebase Ready</span>
+          <span>Supabase Ready</span>
+          <span>API Ready</span>
+          <span>PWA Ready</span>
+        </div>
+      </article>
+    </section>
+  </main>
+
+<!-- ========================================= -->
+<!-- COUNTDOWN OVERLAY -->
+<!-- ========================================= -->
+
+<div id="countdownOverlay" class="overlay hidden">
+
+  <div class="countdown-box glass">
+
+      <h2>Get Ready</h2>
+
+      <div id="countdownValue">
+          3
+      </div>
+
+      <p>Press STOP as close as possible to the target time.</p>
+
+  </div>
+
+</div>
+
+<!-- ========================================= -->
+<!-- RESULT MODAL -->
+<!-- ========================================= -->
+
+<div id="resultModal" class="overlay hidden">
+
+  <div class="result-card glass">
+
+      <h2>Round Complete</h2>
+
+      <div class="result-grid">
+
+          <div class="result-item">
+              <span>Target Time</span>
+              <strong id="resultTarget">8.35s</strong>
+          </div>
+
+          <div class="result-item">
+              <span>Your Time</span>
+              <strong id="resultPlayer">8.31s</strong>
+          </div>
+
+          <div class="result-item">
+              <span>Difference</span>
+              <strong id="resultDifference">0.04s</strong>
+          </div>
+
+          <div class="result-item">
+              <span>Accuracy</span>
+              <strong id="resultAccuracy">99.52%</strong>
+          </div>
+
+      </div>
+
+      <div class="stars">
+
+          <span id="star1">★</span>
+          <span id="star2">★</span>
+          <span id="star3">★</span>
+          <span id="star4">★</span>
+          <span id="star5">★</span>
+
+      </div>
+
+      <div class="rating">
+
+          <h3 id="ratingText">
+
+              LEGENDARY
+
+          </h3>
+
+      </div>
+
+      <div class="reward-grid">
+
+          <div class="reward-box">
+
+              <span>XP Earned</span>
+
+              <strong id="xpEarned">
+
+                  +150 XP
+
+              </strong>
+
+          </div>
+
+          <div class="reward-box">
+
+              <span>Coins</span>
+
+              <strong id="coinsEarned">
+
+                  +75
+
+              </strong>
+
+          </div>
+
+      </div>
+
+      <div id="newHighScoreBanner" class="new-record hidden">
+
+          🎉 NEW HIGH SCORE!
+
+      </div>
+
+      <div class="result-buttons">
+
+          <button id="playAgainBtn" class="primary-btn">
+
+              Play Again
+
+          </button>
+
+          <button id="homeBtn" class="secondary-btn">
+
+              Home
+
+          </button>
+
+          <button id="shareBtn" class="ghost-btn">
+
+              Share Score
+
+          </button>
+
+      </div>
+
+  </div>
+
+</div>
+
+<!-- ========================================= -->
+<!-- ACHIEVEMENT POPUP -->
+<!-- ========================================= -->
+
+<div id="achievementPopup" class="achievement-popup hidden">
+
+  <div class="achievement-content">
+
+      <div class="achievement-icon">
+
+          🏆
+
+      </div>
+
+      <div>
+
+          <small>
+
+              Achievement Unlocked
+
+          </small>
+
+          <h3 id="achievementTitle">
+
+              First Game
+
+          </h3>
+
+      </div>
+
+  </div>
+
+</div>
+
+<!-- ========================================= -->
+<!-- LEVEL UP POPUP -->
+<!-- ========================================= -->
+
+<div id="levelPopup" class="level-popup hidden">
+
+  <div class="level-content">
+
+      <h2>
+
+          LEVEL UP!
+
+      </h2>
+
+      <h1 id="newLevel">
+
+          2
+
+      </h1>
+
+  </div>
+
+</div>
+
+<!-- ========================================= -->
+<!-- DAILY REWARD -->
+<!-- ========================================= -->
+
+<div id="dailyRewardModal" class="overlay hidden">
+
+  <div class="reward-card glass">
+
+      <h2>
+
+          Daily Reward
+
+      </h2>
+
+      <div class="daily-coins">
+
+          🪙 +100
+
+      </div>
+
+      <div class="daily-xp">
+
+          ⭐ +250 XP
+
+      </div>
+
+      <button id="claimReward" class="primary-btn">
+
+          Claim Reward
+
+      </button>
+
+  </div>
+
+</div>
+
+  <footer class="footer">
+    <span>Version 1.0.0</span>
+    <span>Developer Placeholder</span>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
